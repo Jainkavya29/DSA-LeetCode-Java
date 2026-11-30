@@ -39,6 +39,7 @@ leetcode dsa
 | [0415-add-strings](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0415-add-strings/) | Easy |
 | [0507-perfect-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0509-fibonacci-number/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -147,6 +148,7 @@ leetcode dsa
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
@@ -160,6 +162,7 @@ leetcode dsa
 | [0678-valid-parenthesis-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1903-largest-odd-number-in-string/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -176,11 +179,13 @@ leetcode dsa
 | [0349-intersection-of-two-arrays](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0414-third-maximum-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0455-assign-cookies/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0455-assign-cookies/) | Easy |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -481,4 +486,8 @@ leetcode dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0509-fibonacci-number/) | Easy |
+## Polygons
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 <!---LeetCode Topics End-->
