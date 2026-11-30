@@ -146,6 +146,7 @@ leetcode dsa
 | [0496-next-greater-element-i](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
+| [0566-reshape-the-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
@@ -377,6 +378,7 @@ leetcode dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0415-add-strings](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0415-add-strings/) | Easy |
+| [0566-reshape-the-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
 | [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -391,6 +393,7 @@ leetcode dsa
 | [0048-rotate-image](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0048-rotate-image/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0566-reshape-the-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Manacher
