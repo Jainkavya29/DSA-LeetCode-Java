@@ -148,6 +148,7 @@ leetcode dsa
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
+| [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1539-kth-missing-positive-number/) | Easy |
@@ -374,6 +375,7 @@ leetcode dsa
 | ------- | ------- |
 | [0415-add-strings](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0415-add-strings/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
+| [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## DP on Trees
 | Problem Name | Difficulty |
@@ -386,6 +388,7 @@ leetcode dsa
 | [0048-rotate-image](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0048-rotate-image/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 ## Manacher
 | Problem Name | Difficulty |
