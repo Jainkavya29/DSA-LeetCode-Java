@@ -137,6 +137,7 @@ leetcode dsa
 | [0228-summary-ranges](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0228-summary-ranges/) | Easy |
 | [0229-majority-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0229-majority-element-ii/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0260-single-number-iii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0283-move-zeroes/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -478,6 +479,7 @@ leetcode dsa
 | [0137-single-number-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0231-power-of-two/) | Easy |
+| [0260-single-number-iii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0260-single-number-iii/) | Medium |
 | [0268-missing-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0268-missing-number/) | Easy |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 ## String Matching
