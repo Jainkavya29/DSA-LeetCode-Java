@@ -115,6 +115,7 @@ leetcode dsa
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0027-remove-element/) | Easy |
 | [0048-rotate-image](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0048-rotate-image/) | Medium |
+| [0051-n-queens](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0055-jump-game/) | Medium |
 | [0066-plus-one](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0066-plus-one/) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -490,6 +491,7 @@ leetcode dsa
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0051-n-queens](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0078-subsets/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -499,4 +501,8 @@ leetcode dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0976-largest-perimeter-triangle/) | Easy |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
