@@ -155,6 +155,7 @@ leetcode dsa
 | [0566-reshape-the-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
 | [0867-transpose-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0867-transpose-matrix/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0905-sort-array-by-parity/) | Easy |
@@ -433,6 +434,7 @@ leetcode dsa
 | [0700-search-in-a-binary-search-tree](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
