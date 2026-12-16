@@ -168,6 +168,7 @@ leetcode dsa
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2540-minimum-common-value/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -383,6 +384,7 @@ leetcode dsa
 | [0169-majority-element](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0229-majority-element-ii/) | Medium |
 | [0387-first-unique-character-in-a-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -444,6 +446,7 @@ leetcode dsa
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1539-kth-missing-positive-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
+| [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2540-minimum-common-value/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
