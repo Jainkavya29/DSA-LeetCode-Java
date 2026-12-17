@@ -171,6 +171,7 @@ leetcode dsa
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
+| [2239-find-closest-number-to-zero](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2239-find-closest-number-to-zero/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2540-minimum-common-value/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
