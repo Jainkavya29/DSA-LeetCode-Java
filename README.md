@@ -156,6 +156,7 @@ leetcode dsa
 | [0540-single-element-in-a-sorted-array](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0704-binary-search](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0704-binary-search/) | Easy |
+| [0724-find-pivot-index](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0735-asteroid-collision/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0860-lemonade-change](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0860-lemonade-change/) | Easy |
@@ -535,6 +536,7 @@ leetcode dsa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0410-split-array-largest-sum](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0724-find-pivot-index](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0724-find-pivot-index/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
