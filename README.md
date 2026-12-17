@@ -104,6 +104,7 @@ leetcode dsa
 | [0242-valid-anagram](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0383-ransom-note](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0496-next-greater-element-i/) | Easy |
 | [2540-minimum-common-value](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2540-minimum-common-value/) | Easy |
@@ -286,6 +287,7 @@ leetcode dsa
 | [0208-implement-trie-prefix-tree](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0242-valid-anagram](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0344-reverse-string/) | Easy |
+| [0383-ransom-note](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0415-add-strings](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0415-add-strings/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -391,6 +393,7 @@ leetcode dsa
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0169-majority-element/) | Easy |
 | [0229-majority-element-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0229-majority-element-ii/) | Medium |
+| [0383-ransom-note](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0383-ransom-note/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
