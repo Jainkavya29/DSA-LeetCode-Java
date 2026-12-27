@@ -140,6 +140,7 @@ leetcode dsa
 | [0152-maximum-product-subarray](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0169-majority-element](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0189-rotate-array/) | Medium |
+| [0198-house-robber](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0198-house-robber/) | Medium |
 | [0217-contains-duplicate](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0228-summary-ranges](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0228-summary-ranges/) | Easy |
@@ -224,6 +225,7 @@ leetcode dsa
 | [0119-pascals-triangle-ii](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0198-house-robber](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0198-house-robber/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/Jainkavya29/DSA-LeetCode-Java/tree/main/0678-valid-parenthesis-string/) | Medium |
